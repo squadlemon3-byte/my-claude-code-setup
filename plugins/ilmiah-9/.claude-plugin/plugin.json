@@ -1,0 +1,9 @@
+{
+  "name": "ilmiah-9",
+  "description": "Skill ilmiah K-Dense bagian 9 dari 9: sympy sampai zarr-python (17 skill)",
+  "version": "1.0.0",
+  "author": {
+    "name": "K-Dense Inc. (dikemas ulang oleh Lemon)"
+  },
+  "license": "MIT"
+}

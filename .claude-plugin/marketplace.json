@@ -7,12 +7,52 @@
     {
       "name": "setup-saya",
       "source": "./plugins/setup-saya",
-      "description": "Setup Claude Code saya"
+      "description": "Setup Claude Code saya (uji sinkron 23 Des)"
     },
     {
-      "name": "scientific-agent-skills",
-      "source": "./plugins/scientific-agent-skills",
-      "description": "177 skill ilmiah dan riset (biologi, kimia, kedokteran, analisis data) dari K-Dense"
+      "name": "ilmiah-1",
+      "source": "./plugins/ilmiah-1",
+      "description": "Skill ilmiah K-Dense bagian 1 dari 9: 13c-metabolic-flux sampai cirq (20 skill)"
+    },
+    {
+      "name": "ilmiah-2",
+      "source": "./plugins/ilmiah-2",
+      "description": "Skill ilmiah K-Dense bagian 2 dari 9: citation-management sampai experimental-design (20 skill)"
+    },
+    {
+      "name": "ilmiah-3",
+      "source": "./plugins/ilmiah-3",
+      "description": "Skill ilmiah K-Dense bagian 3 dari 9: exploratory-data-analysis sampai hypogenic (20 skill)"
+    },
+    {
+      "name": "ilmiah-4",
+      "source": "./plugins/ilmiah-4",
+      "description": "Skill ilmiah K-Dense bagian 4 dari 9: hypothesis-generation sampai medchem (20 skill)"
+    },
+    {
+      "name": "ilmiah-5",
+      "source": "./plugins/ilmiah-5",
+      "description": "Skill ilmiah K-Dense bagian 5 dari 9: modal sampai paperclip (20 skill)"
+    },
+    {
+      "name": "ilmiah-6",
+      "source": "./plugins/ilmiah-6",
+      "description": "Skill ilmiah K-Dense bagian 6 dari 9: paperzilla sampai pydeseq2 (20 skill)"
+    },
+    {
+      "name": "ilmiah-7",
+      "source": "./plugins/ilmiah-7",
+      "description": "Skill ilmiah K-Dense bagian 7 dari 9: pydicom sampai rowan (20 skill)"
+    },
+    {
+      "name": "ilmiah-8",
+      "source": "./plugins/ilmiah-8",
+      "description": "Skill ilmiah K-Dense bagian 8 dari 9: scanpy sampai statsmodels (20 skill)"
+    },
+    {
+      "name": "ilmiah-9",
+      "source": "./plugins/ilmiah-9",
+      "description": "Skill ilmiah K-Dense bagian 9 dari 9: sympy sampai zarr-python (17 skill)"
     }
   ],
   "description": "Marketplace pribadi Lemon"

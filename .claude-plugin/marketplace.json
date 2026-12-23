@@ -1,0 +1,11 @@
+{
+  "name": "lemon-marketplace",
+  "owner": { "name": "Lemon" },
+  "plugins": [
+    {
+      "name": "setup-saya",
+      "source": "./plugins/setup-saya",
+      "description": "Setup Claude Code saya"
+    }
+  ]
+}

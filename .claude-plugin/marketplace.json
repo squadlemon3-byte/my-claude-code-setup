@@ -1,6 +1,8 @@
 {
   "name": "lemon-marketplace",
-  "owner": { "name": "Lemon" },
+  "owner": {
+    "name": "Lemon"
+  },
   "plugins": [
     {
       "name": "setup-saya",
@@ -9,11 +11,9 @@
     },
     {
       "name": "scientific-agent-skills",
-      "source": {
-        "source": "github",
-        "repo": "squadlemon3-byte/scientific-agent-skills"
-      },
+      "source": "./plugins/scientific-agent-skills",
       "description": "177 skill ilmiah dan riset (biologi, kimia, kedokteran, analisis data) dari K-Dense"
     }
-  ]
+  ],
+  "description": "Marketplace pribadi Lemon"
 }

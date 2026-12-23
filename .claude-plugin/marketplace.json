@@ -6,6 +6,14 @@
       "name": "setup-saya",
       "source": "./plugins/setup-saya",
       "description": "Setup Claude Code saya"
+    },
+    {
+      "name": "scientific-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "squadlemon3-byte/scientific-agent-skills"
+      },
+      "description": "177 skill ilmiah dan riset (biologi, kimia, kedokteran, analisis data) dari K-Dense"
     }
   ]
 }
